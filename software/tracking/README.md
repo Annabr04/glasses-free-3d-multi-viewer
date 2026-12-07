@@ -6,6 +6,7 @@ This component provides real-time 3D positions of viewers’ eyes so that the al
 
 ## Contents
 
+- `progress_note_2026-12-07.md` — Research summary of recent advances: multi-person eye tracking with spatiotemporal multiplexing (TCL SID 2025), phase-aware risk-constrained rendering for eye-position uncertainty, dual-user eye-tracked lenticular display (SUSTech SID 2025), and multi-view multi-person markerless motion capture review.
 - `progress_note_2026-11-30.md` — Research summary of recent advances: infrared-guided multi-user eye localization (IGM-MELv2), EyeReal eye-tracked light-field optimization, multi-view gaze target estimation (ICCV 2025), and hybrid prediction / sensor fusion notes.
 - `progress_note_2026-11-16.md` — Research summary of recent advances in multi-person eye tracking, motion prediction, latency compensation, and sensor fusion for autostereoscopic displays (Lin et al., Lu et al., Su et al., multi-view surveys).
 - `progress_note_2026-11-09.md` — Earlier research summary of multi-person tracking, gaze estimation, and related techniques.
